@@ -1,0 +1,196 @@
+@use "../../variables/breakpoints" as bp;
+
+
+.faq-block {
+
+    &__header {
+        text-align: center;
+        max-width: 780px;
+        margin: 0 auto;
+    }
+
+    &__title {
+        color: var(--gb_dark_text);
+    }
+
+    .block-desc {
+        margin: 0 auto;
+        max-width: 588px;
+
+        @include bp.max(lg) {
+            max-width: 100%;
+        }
+    }
+
+    &__list {
+        margin: 0 auto;
+        padding: 0;
+        max-width: 780px;
+    }
+
+    &__item {
+        background: var(--gb_white);
+        border-radius: 6px;
+        margin-bottom: var(--gb_space_6); // 16px
+        transition: background 0.3s ease;
+
+
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        &:has(.faq-block__trigger[aria-expanded="true"]) {
+            background: var(--gb_creme_green);
+        }
+    }
+
+    &__term {
+        margin: 0;
+        font-weight: inherit;
+    }
+
+    &__trigger {
+        align-items: center;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        gap: 28px;
+        justify-content: space-between;
+        padding: 20px;
+        position: relative;
+        text-align: left;
+        width: 100%;
+        margin: 0;
+        height: auto;
+        padding-right: 64px;
+        outline: none;
+
+        @include bp.max(md) {
+            padding: 16px;
+            gap: 9px;
+            padding-right: 49px;
+        }
+
+        &:hover {
+            background-color: transparent;
+        }
+
+        // Focus-visible ring
+        &:focus-visible {
+            outline: 2px solid var(--gb_primary_green);
+            outline-offset: -2px;
+            border-radius: 6px;
+        }
+    }
+
+    &__question {
+        color: var(--gb_primary_green);
+        margin-bottom: 0;
+    }
+
+    &__icon {
+        flex-shrink: 0;
+        width: 36px;
+        height: 36px;
+        background: var(--gb_primary_green);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: unset;
+        transition: all 0.3s ease;
+        position: absolute;
+        right: 12px;
+        top: 15px;
+        transform: unset;
+
+        @include bp.max(md) {
+            width: 30px;
+            height: 30px;
+            top: 12px;
+            right: 10px;
+        }
+    }
+
+    &__icon-shape {
+        display: block;
+        height: 16.5px;
+        width: 16.5px;
+        position: relative;
+
+        @include bp.max(md) {
+            width: 14px;
+            height: 14px;
+        }
+
+        &::before {
+            background: var(--gb_white);
+            border-radius: 2px;
+            content: "";
+            height: 2px;
+            left: 0;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            transition: transform 0.3s ease;
+            width: 100%;
+        }
+
+        &::after {
+            background: var(--gb_white);
+            border-radius: 2px;
+            content: "";
+            height: 100%;
+            left: 50%;
+            position: absolute;
+            top: 0;
+            transform: translateX(-50%);
+            transition: transform 0.3s ease;
+            width: 2px;
+        }
+    }
+
+    &__trigger[aria-expanded="true"] &__icon-shape {
+        &::after {
+            transform: translateX(-50%) rotate(90deg);
+            opacity: 0;
+        }
+    }
+
+    &__trigger[aria-expanded="true"] &__icon {
+        border-color: var(--gb_primary_green);
+    }
+
+    &__panel {
+        margin: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+
+        &:not([hidden]) {
+            max-height: 9999px;
+        }
+
+        &[hidden] {
+            display: block;
+            max-height: 0;
+            visibility: hidden;
+        }
+    }
+
+    &__answer {
+        padding: 0 20px 20px;
+
+        @include bp.max(md) {
+            padding: 0 22px 16px 16px;
+        }
+
+        ul {
+            &:last-child {
+                margin: 0;
+            }
+        }
+    }
+}

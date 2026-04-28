@@ -1,0 +1,33 @@
+{
+    "name": "acf/cta-tiles",
+    "title": "CTA Tiles",
+    "description": "A custom cta tiles block.",
+    "editorScript": "wp-theme-cta-tiles",
+    "script": "wp-theme-cta-tiles",
+    "style": "wp-theme-cta-tiles",
+    "editorStyle": "wp-theme-cta-tiles",
+    "category": "theme-blocks",
+    "icon": "button",
+    "keywords": [
+        "CTA Tiles",
+        "CTA",
+        "Tiles"
+    ],
+    "supports": {
+        "align": true,
+        "anchor": true
+    },
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "block-cta-tiles.php"
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview": "cta-tiles-preview.webp"
+            }
+        }
+    },
+    "align": "full"
+}

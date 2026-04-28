@@ -1,0 +1,30 @@
+{
+    "name": "acf/faq",
+    "title": "FAQs",
+    "description": "A custom faq block.",
+    "editorScript": "wp-theme-faq",
+    "script": "wp-theme-faq",
+    "editorStyle": "wp-theme-faq",
+    "category": "theme-blocks",
+    "icon": "editor-ol",
+    "keywords": [
+        "faq"
+    ],
+    "supports": {
+        "align": true,
+        "anchor": true
+    },
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "block-faq.php"
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview": "faq-preview.webp"
+            }
+        }
+    },
+    "align": "full"
+}

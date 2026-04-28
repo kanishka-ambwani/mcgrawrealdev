@@ -1,0 +1,80 @@
+@use "../../variables/breakpoints" as bp;
+
+.stats-block {
+
+	&__list {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		row-gap: var(--gb_space_9);
+
+		@include bp.max(lg) {
+			gap: 18px;
+		}
+	}
+
+	&__item {
+		display: flex;
+		flex: 0 0 33.333%;
+		justify-content: center;
+		margin: 0 auto;
+		position: relative;
+
+		@include bp.max(lg) {
+			flex: 0 0 100%;
+			// justify-content: flex-start;
+		}
+	}
+
+	&__content {
+		text-align: center;
+
+		@include bp.max(lg) {
+			display: flex;
+			align-items: center;
+			text-align: left;
+			gap: 16px;
+
+		}
+	}
+
+	&__number {
+		color: var(--gb_lime_green);
+		line-height: var(--line_height_105per);
+
+		@include bp.max(lg) {
+			min-width: clamp(150px, calc(102.31px + 14.903vw), 250px);
+		}
+
+		span {
+			transition: all 0.2s ease-in-out;
+			color: var(--gb_lime_green);
+		}
+	}
+
+	&__title {
+		text-align: center;
+		max-width: 780px;
+		margin: 0 auto;
+	}
+
+	&__description {
+		@include bp.max(md) {
+			font-size: var(--gb_font_size_label-s);
+			font-weight: 600;
+			letter-spacing: var(--ls-label-base);
+		}
+	}
+
+	.block-desc {
+		margin: 0 auto;
+		max-width: 588px;
+
+		@include bp.max(lg) {
+			max-width: 100%;
+		}
+	}
+}

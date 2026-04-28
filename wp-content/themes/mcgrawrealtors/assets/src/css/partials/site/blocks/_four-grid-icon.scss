@@ -1,0 +1,187 @@
+@use "../../variables/breakpoints" as bp;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Tiled Text Block  —  BEM
+// Supports: flex 4-col (default), tiled-two-columns, tiled-three-columns
+// Grid variant: add .varation-style-grid on the block element
+// ─────────────────────────────────────────────────────────────────────────────
+
+// CSS custom property for gap — keeps calc() expressions DRY
+.tiled-text-block {
+	--_tiled-gap: var(--gb_space_9); // 24px → 30px (responsive)
+
+	// ── Block heading ──────────────────────────────────────────────────────────
+	&__title {
+		text-align: center;
+	}
+
+	// ── Grid/flex list  (ul reset) ────────────────────────────────────────────
+	&__list {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--_tiled-gap);
+		justify-content: center;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	// ── Single card ───────────────────────────────────────────────────────────
+	// Default: 4-column flex
+	// Formula: (100% - 3 gaps) / 4  →  calc(25% - (3 * gap / 4))
+	// Using CSS var inside calc() requires multiplying the var numerically.
+	// We use a fixed computed gap (20px at desktop, matching --gb_space_9≈24px).
+	// The precise dynamic version is: calc((100% - (3 * var(--_tiled-gap))) / 4)
+	&__item {
+		background-color: var(--gb_Primary_Pale_Blue);
+		border-radius: 20px;
+		flex: 0 0 calc((100% - (3 * var(--_tiled-gap))) / 4);
+		padding: var(--gb_space_10) var(--gb_space_10) var(--gb_space_11); // 36px 36px 48px
+
+		@include bp.max(lg) {
+			flex: 0 0 calc((100% - var(--_tiled-gap)) / 2);
+			padding: var(--gb_space_10) var(--gb_space_10) var(--gb_space_11);
+		}
+
+		@include bp.max(md) {
+			display: flex;
+			flex: 0 0 100%;
+			gap: var(--gb_space_8); // 20px → 24px
+			padding: var(--gb_space_9) var(--gb_space_9) var(--gb_space_10);
+		}
+	}
+
+	// ── Icon wrapper ──────────────────────────────────────────────────────────
+	&__icon {
+		display: flex;
+
+		@include bp.max(md) {
+			flex: 0 0 48px;
+		}
+
+		img {
+			height: 54px;
+			object-fit: contain;
+			width: 54px;
+
+			@include bp.max(md) {
+				height: 48px;
+				width: 48px;
+			}
+		}
+	}
+
+	// ── Body / text area ──────────────────────────────────────────────────────
+	&__body {
+		@include bp.max(md) {
+			flex: 1 0 0;
+		}
+	}
+
+	// ── Card heading ──────────────────────────────────────────────────────────
+	&__card-title {
+		margin: 0;
+	}
+
+	// ── Description paragraph ─────────────────────────────────────────────────
+	&__description {
+		margin: 0;
+
+		// Invert text when placed on a dark background container
+		.primary-dark-blue & {
+			color: var(--gb_navy);
+		}
+	}
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// FLEX LAYOUT VARIATIONS
+// Add modifier class on the .tiled-text-block element.
+// ─────────────────────────────────────────────────────────────────────────────
+
+// ── Two-column flex ───────────────────────────────────────────────────────────
+.tiled-two-columns {
+	.tiled-text-block__item {
+		flex: 0 0 calc((100% - var(--_tiled-gap)) / 2);
+
+		@include bp.max(md) {
+			flex: 0 0 100%;
+		}
+	}
+}
+
+// ── Three-column flex ─────────────────────────────────────────────────────────
+.tiled-three-columns {
+	.tiled-text-block__item {
+		flex: 0 0 calc((100% - (2 * var(--_tiled-gap))) / 3);
+
+		@include bp.max(lg) {
+			flex: 0 0 calc((100% - var(--_tiled-gap)) / 2);
+		}
+
+		@include bp.max(md) {
+			flex: 0 0 100%;
+		}
+	}
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// GRID LAYOUT VARIATION  —  .varation-style-grid
+// Replaces flex with CSS Grid; column count driven by additional modifier classes.
+// Default (no extra class): 4-column grid
+// ─────────────────────────────────────────────────────────────────────────────
+
+.varation-style-grid {
+
+	// ── 4-column grid (default) ──────────────────────────────────────────────
+	.tiled-text-block__list {
+		display: grid;
+		gap: var(--_tiled-gap);
+		grid-template-columns: repeat(4, 1fr);
+		justify-content: unset; // reset flex value
+
+		@include bp.max(lg) {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		@include bp.max(md) {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	// Grid items don't need flex sizing — grid handles it
+	.tiled-text-block__item {
+		flex: none; // reset any inherited flex shorthand
+
+		@include bp.max(md) {
+			display: flex;
+			gap: var(--gb_space_8);
+		}
+	}
+
+	// ── Two-column grid ───────────────────────────────────────────────────────
+	&.tiled-two-columns {
+		.tiled-text-block__list {
+			grid-template-columns: repeat(2, 1fr);
+
+			@include bp.max(md) {
+				grid-template-columns: 1fr;
+			}
+		}
+	}
+
+	// ── Three-column grid ─────────────────────────────────────────────────────
+	&.tiled-three-columns {
+		.tiled-text-block__list {
+			grid-template-columns: repeat(3, 1fr);
+
+			@include bp.max(lg) {
+				grid-template-columns: repeat(2, 1fr);
+			}
+
+			@include bp.max(md) {
+				grid-template-columns: 1fr;
+			}
+		}
+	}
+}

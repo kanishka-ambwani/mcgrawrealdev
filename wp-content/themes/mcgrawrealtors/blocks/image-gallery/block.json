@@ -1,0 +1,25 @@
+{
+    "name": "acf/image-gallery",
+    "title": "Image Gallery",
+    "description": "A custom Image Gallery block.",
+    "category": "theme-blocks",
+    "icon": "format-gallery",
+    "keywords": ["image-gallery", "image", "gallery"],
+    "supports": {
+        "align": true,
+        "anchor": true
+    },
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "block-image-gallery.php"
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview": "image-gallery-preview.webp"
+            }
+        }
+    },
+    "align": "full"
+}

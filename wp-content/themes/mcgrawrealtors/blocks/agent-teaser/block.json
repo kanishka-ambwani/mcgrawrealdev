@@ -1,0 +1,25 @@
+{
+	"name": "acf/agent-teaser",
+	"title": "Agent Teaser",
+	"description": "A custom Agent Teaser block.",
+	"category": "theme-blocks",
+	"icon": "format-quote",
+	"keywords": ["agent", "teaser"],
+	"supports": {
+        "align": true,
+        "anchor": true
+    },
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "block-agent-teaser.php"
+	},
+	"example": {
+		"attributes": {
+			"mode": "preview",
+			"data": {
+				"preview": "agent-teaser-preview.webp"
+			}
+		}
+	},
+	"align": "full"
+}

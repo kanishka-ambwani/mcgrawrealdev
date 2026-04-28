@@ -1,0 +1,172 @@
+@use "../../variables/breakpoints" as bp;
+
+// ============================================================
+//  Column Text Block  — BEM + Project Variables
+// ============================================================
+
+.column-text {
+
+	display: grid;
+	gap: var(--gb_space_12, 40px);
+	grid-template-columns: repeat(2, 1fr);
+	margin-bottom: var(--gb_space_13, 48px);
+
+	@include bp.max(lg) {
+		grid-template-columns: 1fr;
+		gap: var(--gb_space_10, 30px);
+		margin-bottom: var(--gb_space_12, 52px);
+	}
+
+	&:last-child {
+		margin-bottom: 0;
+	}
+
+	// ── Child Columns ─────────────────────────────────────────
+	&__col {
+		// Base column styles if needed
+	}
+
+	// ── Modifiers ─────────────────────────────────────────────
+	&--three-col {
+		grid-template-columns: repeat(3, 1fr);
+		// Assuming 41px gap matches two-col token roughly
+		gap: var(--gb_space_12, 40px);
+
+		@include bp.max(lg) {
+			grid-template-columns: 1fr;
+			gap: var(--gb_space_10, 30px);
+		}
+	}
+}
+
+.text-block {
+	&__heading {
+		max-width: 1080px;
+		color: var(--gb_creme_green);
+
+		a {
+			border: 2px solid var(--gb_lime_green);
+			border-radius: clamp(6px, calc(0.375rem + ((1vw - 7.68px) * 0.6873)), 10px);
+			font-weight: inherit;
+			padding: 7px 10px 1px;
+			color: var(--gb_creme_green);
+			text-decoration: none;
+
+			@include bp.max(md) {
+				padding: 5px 5px 1px;
+				border-width: 1px;
+			}
+
+			&:hover {
+				background: rgba(175, 209, 60, 0.20);
+			}
+		}
+	}
+
+	ul {
+		li {
+			margin-bottom: clamp(14px, calc(10.444px + 0.463vw), 16px);
+		}
+	}
+
+	strong {
+		font-weight: 500;
+	}
+}
+
+// ─── Block Quote ───
+.block-quote {
+	position: relative;
+	padding-left: 30px;
+	padding-top: 0;
+
+	@include bp.max(md) {
+		padding-left: 22px;
+	}
+
+	&:after {
+		display: none;
+	}
+
+	&::before {
+		content: "";
+		position: absolute;
+		left: 0;
+		top: 0;
+		bottom: 0;
+		width: 6px;
+		background-color: var(--gb_lime_green);
+		border-radius: 2px;
+
+		@include bp.max(md) {
+			width: 4px;
+		}
+	}
+
+	&__icon {
+		width: 50px;
+		height: 50px;
+
+		img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+		}
+
+		@include bp.max(md) {
+			width: 40px;
+			height: 40px;
+		}
+	}
+
+	&__content {
+		color: var(--gb_neutral_black);
+	}
+
+	&__author {
+		display: flex;
+		align-items: center;
+		gap: clamp(10px, calc(6.444px + 0.463vw), 12px);
+	}
+
+	&__avatar {
+		width: 54px;
+		height: 54px;
+		border-radius: 50%;
+		overflow: hidden;
+		flex-shrink: 0;
+
+		@include bp.max(md) {
+			width: 48px;
+			height: 48px;
+		}
+
+		img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			object-position: top;
+		}
+
+		&:empty {
+			display: none;
+		}
+	}
+
+	&__info {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+	}
+
+	&__name {
+		color: var(--gb_neutral_black);
+		margin-bottom: 5px;
+	}
+
+	&__designation {
+		color: var(--gb_neutral_black);
+	}
+}

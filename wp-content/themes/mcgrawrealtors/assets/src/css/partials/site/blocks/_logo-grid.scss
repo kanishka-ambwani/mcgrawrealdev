@@ -1,0 +1,99 @@
+@use "../../variables/breakpoints" as bp;
+
+.logo-grid {
+
+    .block-title {
+        max-width: 780px;
+        margin: 0 auto;
+    }
+
+    .block-description {
+        max-width: 588px;
+        margin: 0 auto;
+    }
+
+    &__container {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+
+
+        @include bp.max(lg) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        @include bp.max(sm) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    &__item {
+        position: relative;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: -1px;
+        margin-bottom: -1px;
+        min-height: clamp(110px, calc(6.875rem + ((1vw - 7.68px) * 8.5911)), 160px);
+
+        &:last-child {
+            .box--br {
+                display: none;
+            }
+        }
+    }
+
+    &__img-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: clamp(8px, calc(0.5rem + ((1vw - 7.68px) * 0.3436)), 10px);
+        max-height: clamp(34px, calc(2.125rem + ((1vw - 7.68px) * 1.2027)), 41px);
+        max-width: clamp(99px, calc(6.1875rem + ((1vw - 7.68px) * 3.6082)), 120px);
+
+        img {
+            height: 100%;
+            width: 100%;
+        }
+    }
+}
+
+.border-vector {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+
+    .box {
+        position: absolute;
+        width: clamp(20px, calc(1.25rem + ((1vw - 7.68px) * 1.3746)), 28px);
+        height: clamp(20px, calc(1.25rem + ((1vw - 7.68px) * 1.3746)), 28px);
+        border: 1px solid var(--gb_primary_green);
+
+        &--line1 {
+            left: 0;
+            border-right: 0;
+            border-bottom: 0;
+        }
+
+        &--line2 {
+            right: 0;
+            border-left: 0;
+            border-bottom: 0;
+        }
+
+        &--line3 {
+            bottom: 0;
+            right: 0;
+            border-top: 0;
+            border-left: 0;
+        }
+
+        &--line4 {
+            bottom: 0;
+            left: 0;
+            border-top: 0;
+            border-right: 0;
+        }
+    }
+}

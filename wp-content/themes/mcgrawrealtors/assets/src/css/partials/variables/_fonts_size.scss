@@ -1,0 +1,91 @@
+:root {
+	// ─── HEADING FONT SIZES (clamp: 768px → 1350px) ───────────────────────────
+	// H1 Sans: D 72px / M 42px  →  SCALE = (72-42)/5.82 = 5.1546
+	--gb_font_size_1: clamp(42px, calc(2.625rem + ((1vw - 7.68px) * 5.1546)), 72px);
+
+	// H1 Script: D 84px / M 48px  →  SCALE = (84-48)/5.82 = 6.1856
+	--gb_font_size_1s: clamp(48px, calc(3rem + ((1vw - 7.68px) * 6.1856)), 84px);
+
+	// H2 Sans: D 72px / M 42px  (same as H1 Sans)
+	--gb_font_size_2: clamp(42px, calc(2.625rem + ((1vw - 7.68px) * 5.1546)), 72px);
+
+	// H2 Script: D 84px / M 44px  →  SCALE = (84-44)/5.82 = 6.8728
+	--gb_font_size_2s: clamp(44px, calc(2.75rem + ((1vw - 7.68px) * 6.8728)), 84px);
+
+	// H3 Sans: D 58px / M 36px  →  SCALE = (58-36)/5.82 = 3.7800
+	--gb_font_size_3: clamp(36px, calc(2.25rem + ((1vw - 7.68px) * 3.7800)), 58px);
+
+	// H4 Sans: D 48px / M 30px  →  SCALE = (48-30)/5.82 = 3.0928
+	--gb_font_size_4: clamp(30px, calc(1.875rem + ((1vw - 7.68px) * 3.0928)), 48px);
+
+	// H5 Sans: D 40px / M 26px  →  SCALE = (40-26)/5.82 = 2.4055
+	--gb_font_size_5: clamp(26px, calc(1.625rem + ((1vw - 7.68px) * 2.4055)), 40px);
+
+	// H6 Sans: D 34px / M 22px  →  SCALE = (34-22)/5.82 = 2.0619
+	--gb_font_size_6: clamp(22px, calc(1.375rem + ((1vw - 7.68px) * 2.0619)), 34px);
+
+	// ─── LABEL FONT SIZES ─────────────────────────────────────────────────────
+	// Label Huge: D 100px / M 48px  →  SCALE = 52/5.82 = 8.9347
+	--gb_font_size_label-huge: clamp(48px, calc(3rem + ((1vw - 7.68px) * 8.9347)), 100px);
+
+	// Label 6XL: D 32px / M 26px  →  SCALE = 6/5.82 = 1.0309
+	--gb_font_size_label-6xl: clamp(26px, calc(1.625rem + ((1vw - 7.68px) * 1.0309)), 32px);
+
+	// Label 4XL: D 28px / M 24px  →  SCALE = 4/5.82 = 0.6873
+	--gb_font_size_label-4xl: clamp(24px, calc(1.5rem + ((1vw - 7.68px) * 0.6873)), 28px);
+
+	// Label 2XL: D 24px / M 22px  →  SCALE = 2/5.82 = 0.3436
+	--gb_font_size_label-2xl: clamp(22px, calc(1.375rem + ((1vw - 7.68px) * 0.3436)), 24px);
+
+	// Label XL: D 22px / M 20px  →  SCALE = 2/5.82 = 0.3436
+	--gb_font_size_label-xl: clamp(20px, calc(1.25rem + ((1vw - 7.68px) * 0.3436)), 22px);
+
+	// Label L: D 20px / M 18px  →  SCALE = 2/5.82 = 0.3436
+	--gb_font_size_label-l: clamp(18px, calc(1.125rem + ((1vw - 7.68px) * 0.3436)), 20px);
+
+	// Label M: D 18px / M 16px  →  SCALE = 2/5.82 = 0.3436
+	--gb_font_size_label-m: clamp(16px, calc(1rem + ((1vw - 7.68px) * 0.3436)), 18px);
+
+	// Label S: D 16px / M 15px  →  SCALE = 1/5.82 = 0.1718
+	--gb_font_size_label-s: clamp(15px, calc(0.9375rem + ((1vw - 7.68px) * 0.1718)), 16px);
+
+	// Label XS: D 15px / M 14px  →  SCALE = 1/5.82 = 0.1718
+	--gb_font_size_label-xs: clamp(14px, calc(0.875rem + ((1vw - 7.68px) * 0.1718)), 15px);
+
+	// Label 2XS: D 14px / M 13px  →  SCALE = 1/5.82 = 0.1718
+	--gb_font_size_label-2xs: clamp(13px, calc(0.8125rem + ((1vw - 7.68px) * 0.1718)), 14px);
+
+	// Label 3XS: D 13px / M 13px  →  fixed
+	--gb_font_size_label-3xs: 13px;
+
+	// Label Caps L: D 20px / M 16px  →  SCALE = 4/5.82 = 0.6873
+	--gb_font_size_label-caps-l: clamp(16px, calc(1rem + ((1vw - 7.68px) * 0.6873)), 20px);
+
+	// Label Caps S: D 16px / M 15px  →  SCALE = 1/5.82 = 0.1718
+	--gb_font_size_label-caps-s: clamp(15px, calc(0.9375rem + ((1vw - 7.68px) * 0.1718)), 16px);
+
+	// Label Caps XS: D 15px / M 14px  →  SCALE = 1/5.82 = 0.1718
+	--gb_font_size_label-caps-xs: clamp(14px, calc(0.875rem + ((1vw - 7.68px) * 0.1718)), 15px);
+
+	// Label Caps 2XS: D 14px / M 13px  →  SCALE = 1/5.82 = 0.1718
+	--gb_font_size_label-caps-2xs: clamp(13px, calc(0.8125rem + ((1vw - 7.68px) * 0.1718)), 14px);
+
+	// ─── BODY FONT SIZES ──────────────────────────────────────────────────────
+	// Text Huge+: D 54px / M 28px  →  SCALE = 26/5.82 = 4.4674
+	--gb_font_size_text-huge-plus: clamp(28px, calc(1.75rem + ((1vw - 7.68px) * 4.4674)), 54px);
+
+	// Text Huge: D 44px / M 26px  →  SCALE = 18/5.82 = 3.0928
+	--gb_font_size_text-huge: clamp(26px, calc(1.625rem + ((1vw - 7.68px) * 3.0928)), 44px);
+
+	// Text 4XL: D 28px / M 22px  →  SCALE = 6/5.82 = 1.0309
+	--gb_font_size_text-4xl: clamp(22px, calc(1.375rem + ((1vw - 7.68px) * 1.0309)), 28px);
+
+	// Text 2XL: D 24px / M 22px  →  SCALE = 2/5.82 = 0.3436
+	--gb_font_size_text-2xl: clamp(22px, calc(1.375rem + ((1vw - 7.68px) * 0.3436)), 24px);
+
+	// Text M: D 18px / M 16px  →  SCALE = 2/5.82 = 0.3436
+	--gb_font_size_text-m: clamp(16px, calc(1rem + ((1vw - 7.68px) * 0.3436)), 18px);
+
+	// Text S: D 16px / M 15px  →  SCALE = 1/5.82 = 0.1718
+	--gb_font_size_text-s: clamp(15px, calc(0.9375rem + ((1vw - 7.68px) * 0.1718)), 16px);
+}

@@ -1,0 +1,25 @@
+{
+	"name": "acf/text-columns",
+	"title": "Text Columns",
+	"description": "A custom Column Text block.",
+	"category": "theme-blocks",
+	"icon": "columns",
+	"keywords": ["column-text", "text", "columns"],
+	"supports": {
+        "align": true,
+        "anchor": true
+    },
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "block-text-columns.php"
+	},
+	"example": {
+		"attributes": {
+			"mode": "preview",
+			"data": {
+				"preview": "text-columns-preview.webp"
+			}
+		}
+	},
+	"align": "full"
+}

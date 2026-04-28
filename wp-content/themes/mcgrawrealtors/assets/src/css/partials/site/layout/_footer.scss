@@ -1,0 +1,248 @@
+@use "../../variables/breakpoints" as bp;
+
+.footer {
+
+	&__inner {
+		background-color: #1e4620;
+	}
+
+	&__top {
+		display: flex;
+		align-items: flex-start;
+		gap: clamp(50px, calc(3.125rem + ((1vw - 7.68px) * 31.9588)), 236px);
+
+		@include bp.max(lg) {
+			flex-direction: column;
+		}
+	}
+
+	&__brand {
+		flex: 0 0 auto;
+		max-width: clamp(400px, calc(25rem + ((1vw - 7.68px) * 10.9966)), 464px);
+
+		@include bp.max(lg) {
+			max-width: 100%;
+			width: 100%;
+		}
+
+		&--top {
+			display: flex;
+
+			gap: var(--gb_space_10);
+
+			@include bp.max(md) {
+				flex-wrap: wrap;
+			}
+		}
+	}
+
+	&__logo-link {
+		display: inline-block;
+		line-height: 0;
+		flex: 141px 0 0;
+
+		&:focus-visible {
+			outline: 3px solid #afd13c;
+			outline-offset: 4px;
+			border-radius: 2px;
+		}
+	}
+
+	&__logo-img {
+		display: block;
+		width: 141px;
+		height: auto;
+		max-height: 46px;
+		object-fit: contain;
+	}
+
+	&__social {
+		display: flex;
+		align-items: center;
+		gap: 20px;
+		flex-wrap: wrap;
+
+		@include bp.max(md) {
+			width: 100%;
+		}
+	}
+
+	&__social-link {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 28px;
+		height: 28px;
+		border-radius: 50%;
+		transition: opacity 0.2s ease, transform 0.2s ease;
+
+		@include bp.max(md) {
+			width: 24px;
+			height: 24px;
+		}
+
+		&:hover {
+			svg {
+				path {
+					fill: var(--gb_white);
+					transition: all .3s ease-in-out;
+				}
+			}
+		}
+
+		&:focus-visible {
+			outline: 3px solid #afd13c;
+			outline-offset: 3px;
+			border-radius: 50%;
+		}
+
+		svg {
+			margin: 0;
+			transition: all .3s ease-in-out;
+
+			path {
+				transition: all .3s ease-in-out;
+			}
+		}
+	}
+
+	&__description {
+		color: var(--gb_white);
+		margin: 0;
+	}
+
+	&__nav-columns {
+		display: flex;
+		gap: 80px;
+		flex-shrink: 0;
+
+		@include bp.max(lg) {
+			gap: 48px;
+		}
+
+		@include bp.max(md) {
+			gap: 40px;
+			width: 100%;
+		}
+
+		@include bp.max(sm) {
+			gap: 32px;
+			max-width: 292px;
+		}
+	}
+
+	&__nav-col {
+		min-width: 160px;
+		flex: 160px 0 0;
+
+		@include bp.max(lg) {
+			flex: 1 0 0;
+			min-width: 100%;
+		}
+
+		@include bp.max(md) {
+			min-width: unset;
+		}
+
+		ul {
+			li {
+				line-height: normal;
+
+				a {
+					font-family: var(--font-tertiary);
+					font-size: var(--gb_font_size_label-caps-2xs);
+					font-weight: 400;
+					line-height: var(--lh-label-caps-2xs);
+					letter-spacing: var(--ls-label-caps-2xs);
+					text-transform: uppercase;
+					color: var(--gb_white);
+
+					&:hover {
+						color: var(--gb_lime_green);
+					}
+				}
+			}
+		}
+	}
+
+	&__nav-heading {
+		color: var(--gb_white);
+		margin: 0;
+	}
+
+	&__nav-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	&__bottom {
+		display: flex;
+		align-items: center;
+		gap: clamp(50px, 3.125rem + (1vw - 7.68px) * 31.9588, 236px);
+		flex-wrap: wrap;
+
+		@include bp.max(md) {
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 20px;
+		}
+	}
+
+	&__bottom-nav {
+		flex: clamp(400px, calc(25rem + ((1vw - 7.68px) * 10.9966)), 464px) 0 0;
+
+		@include bp.max(md) {
+			flex: 100% 0 0;
+		}
+
+		ul {
+			display: flex;
+			align-items: center;
+			gap: 44px;
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			flex-wrap: wrap;
+
+			@media (max-width: 480px) {
+				gap: 24px;
+			}
+
+			li {
+				line-height: normal;
+
+				a {
+					font-family: var(--font-tertiary);
+					font-size: var(--gb_font_size_label-caps-2xs);
+					font-weight: 400;
+					line-height: var(--lh-label-caps-2xs);
+					letter-spacing: var(--ls-label-caps-2xs);
+					text-transform: uppercase;
+					color: rgba(255, 255, 255, 0.8);
+					text-decoration: underline;
+					text-decoration-color: transparent;
+					text-decoration-thickness: 1px;
+					text-underline-offset: 2px;
+
+					&:hover {
+						text-decoration-color: var(--gb_white);
+						color: var(--gb_white);
+					}
+				}
+			}
+		}
+	}
+
+	&__copyright {
+		color: rgba(255, 255, 255, 0.8);
+		margin: 0;
+		flex: 1 0 0;
+		text-transform: uppercase;
+		letter-spacing: 1.96px;
+
+		small {
+			font-size: inherit;
+		}
+	}
+}

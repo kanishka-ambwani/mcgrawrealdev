@@ -1,0 +1,78 @@
+@use "../../variables/breakpoints" as bp;
+
+.icon-grid {
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 57px;
+
+        @include bp.max(lg) {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        @include bp.max(md) {
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        @include bp.max(md) {
+            display: grid;
+            grid-template-columns: 54px 1fr;
+            grid-template-rows: auto auto;
+            column-gap: 24px;
+            row-gap: 10px;
+
+            >[class^="gl-s"] {
+                display: none;
+            }
+        }
+    }
+
+    &__icon {
+        width: 64px;
+        height: 64px;
+        flex-shrink: 0;
+
+        @include bp.max(md) {
+            width: 54px;
+            height: 54px;
+            grid-column: 1;
+            grid-row: 1 / span 2;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+    }
+
+    &__title {
+        color: var(--gb_primary_green);
+
+        @include bp.max(md) {
+            grid-column: 2;
+            grid-row: 1;
+            align-self: start;
+        }
+    }
+
+    &__desc {
+        color: var(--gb_color_charcoal);
+
+        @include bp.max(md) {
+            grid-column: 2;
+            grid-row: 2;
+            align-self: start;
+        }
+    }
+}

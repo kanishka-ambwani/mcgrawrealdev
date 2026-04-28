@@ -1,0 +1,47 @@
+/* -------------------------------------------------
+>> Base Styles
+---------------------------------------------------
+>> Do not edit these styles
+------------------------------------------------- */
+
+a {
+	text-decoration: none;
+	transition: 0.4s ease-in-out;
+	outline: none;
+	position: relative;
+}
+
+/* -------------------------------------------------
+>> Project Styles
+---------------------------------------------------
+>> Edit these styles as required
+------------------------------------------------- */
+
+.page-section {
+
+	a,
+	&:visited {
+		color: var(--gb_link_color);
+		text-decoration: underline;
+		text-decoration-color: var(--gb_color_charcoal);
+		text-decoration-thickness: 2px;
+		text-underline-offset: 3px;
+		font-weight: 600;
+
+		&:hover,
+		&:active {
+			color: var(--gb_link_color_hover);
+			text-decoration-color: transparent;
+		}
+	}
+}
+
+
+.post-image,
+.post-title {
+
+	a,
+	&:visited {
+		border-bottom: none;
+	}
+}

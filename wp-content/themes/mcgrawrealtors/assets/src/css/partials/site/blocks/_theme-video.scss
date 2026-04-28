@@ -1,0 +1,118 @@
+@use "../../variables/breakpoints" as bp;
+
+// ============================================================
+//  Theme Video Block / Popup Trigger — BEM
+// ============================================================
+.theme-video {
+
+    &__block {
+        border-radius: 10px;
+        padding: 0;
+
+        @include bp.max(sm) {
+
+            margin: 0;
+
+        }
+    }
+
+    &__image-wrapper {
+        position: relative;
+        height: clamp(189px, calc(-239.444px + 55.787vw), 430px);
+
+        @media (min-width: 640px) and (max-width: 992px) {
+            height: 350px;
+        }
+
+        a {
+            display: block;
+            height: 100%;
+            text-decoration: none;
+            border: none;
+
+            // Accessibility focus state
+            &:focus-visible {
+                outline: 2px solid var(--gb_color_primary);
+                outline-offset: 4px;
+                border-radius: 0px;
+
+            }
+        }
+
+        picture {
+            height: 100%;
+            display: block; // Ensures picture wraps contents correctly
+        }
+
+        img.theme-video__poster {
+            border-radius: 10px;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            display: block;
+
+        }
+    }
+
+    &__play-button {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--gb_lime_green);
+        border-radius: 10px;
+        height: 54px;
+        width: 80px;
+        /* outline: 7px solid rgba(230, 230, 230, 0.6); */
+        transition: all 0.2s ease-in-out;
+        cursor: pointer;
+
+        @include bp.max(sm) {
+            height: 40px;
+            width: 60px;
+        }
+
+        // Interactive hover targets parent `a`
+        a:hover &,
+        a:focus-visible & {
+            background: var(--gb_primary_green);
+
+            img {
+                filter: brightness(20);
+            }
+        }
+
+        img {
+            height: 18px;
+            width: 18px;
+            position: relative;
+            left: 3px; // Optical centering for play triangle
+            display: block;
+
+            @include bp.max(sm) {
+                height: 12px;
+                width: 12px;
+                left: 2px;
+            }
+        }
+    }
+}
+
+// ============================================================
+//  Lity Overrides for Theme Video Block 
+// ============================================================
+.theme-video {
+    .lity-container {
+        .lity-content {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            justify-content: center;
+            text-align: center;
+            width: 100%;
+        }
+    }
+}

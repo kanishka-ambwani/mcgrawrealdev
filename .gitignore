@@ -1,0 +1,11 @@
+wp-admin/
+wp-includes/
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/plugins/akismet/
+wp-config-sample.php
+readme.html
+license.txt
+*.log

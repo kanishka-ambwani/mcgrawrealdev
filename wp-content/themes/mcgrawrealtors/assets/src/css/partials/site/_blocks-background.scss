@@ -1,0 +1,130 @@
+@mixin bg-scope($name, $css-var, $editor-slug: null) {
+
+	.bg-#{$name},
+	.wp-block.bg-#{$name} {
+		background-color: var(#{$css-var});
+		@content;
+	}
+
+	@if $editor-slug {
+		.editor-bg-#{$editor-slug} {
+			background-color: var(#{$css-var});
+			@content;
+		}
+	}
+}
+
+
+@include bg-scope("primary-green", --gb_primary_green) {
+
+	h1,
+	.heading-1,
+	h2,
+	.heading-2,
+	h3,
+	.heading-3,
+	h4,
+	.heading-4,
+	h5,
+	.heading-5,
+	h6,
+	.heading-6 {
+		color: var(--gb_creme_green);
+
+		span,
+		em {
+			color: var(--gb_white);
+		}
+	}
+
+	.midpage-cta {
+		&--text-only {
+			&__description {
+				color: var(--gb_white);
+			}
+		}
+	}
+
+	.hero-deafult {
+
+		&__description {
+			color: var(--gb_white);
+		}
+
+	}
+
+	.hero-block {
+		&--form {
+			&__description {
+				color: var(--gb_white);
+			}
+		}
+	}
+
+	.stats-block {
+		&__description {
+			color: var(--gb_white);
+		}
+
+		&__number {
+			color: var(--gb_lime_green);
+
+			span {
+				color: var(--gb_lime_green);
+			}
+		}
+	}
+
+	strong {
+		color: var(--gb_lime_green);
+	}
+
+	.block-desc {
+		color: var(--gb_white)
+	}
+
+	.blog-detail {
+		&__date-text {
+			color: var(--gb_white);
+		}
+
+		&__date-img {
+			img {
+				filter: brightness(0) saturate(100%) invert(100%) sepia(6%) saturate(2%) hue-rotate(218deg) brightness(107%) contrast(101%);
+			}
+		}
+
+		.post-by {
+			color: var(--gb_white);
+		}
+
+		.author-name {
+			color: var(--gb_white);
+		}
+
+		&__item {
+			&:hover {
+				.blog-detail__block-title {
+					color: var(--gb_white);
+				}
+			}
+		}
+
+		.share-icon-wrapper {
+
+			&__time {
+				color: var(--gb_white);
+			}
+
+			&__left-content {
+				span {
+					color: var(--gb_white);
+				}
+			}
+
+		}
+	}
+
+}
+
+@include bg-scope("secondary-grey-green", --gb_grey_green) {}

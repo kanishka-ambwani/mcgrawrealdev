@@ -1,0 +1,33 @@
+{
+    "name": "acf/image-alongside-text",
+    "title": "Image Alongside Text",
+    "description": "A custom image alongside text block.",
+    "editorScript": "wp-theme-image-alongside-text",
+    "script": "wp-theme-image-alongside-text",
+    "style": "wp-theme-image-alongside-text",
+    "editorStyle": "wp-theme-image-alongside-text",
+    "category": "theme-blocks",
+    "icon": "columns",
+    "keywords": [
+        "image",
+        "text",
+        "image alongside text"
+    ],
+    "supports": {
+        "align": true,
+        "anchor": true
+    },
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "block-image-alongside-text.php"
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview": "image-alongside-text-preview.webp"
+            }
+        }
+    },
+    "align": "full"
+}

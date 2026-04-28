@@ -1,0 +1,32 @@
+{
+    "name": "acf/icon-grid",
+    "title": "Icon Grid",
+    "description": "A custom icon grid block.",
+    "editorScript": "wp-theme-icon-grid",
+    "script": "wp-theme-icon-grid",
+    "style": "wp-theme-icon-grid",
+    "editorStyle": "wp-theme-icon-grid",
+    "category": "theme-blocks",
+    "icon": "grid-view",
+    "keywords": [
+        "icon",
+        "grid"
+    ],
+    "supports": {
+        "align": true,
+        "anchor": true
+    },
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "block-icon-grid.php"
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview": "icon-grid-preview.webp"
+            }
+        }
+    },
+    "align": "full"
+}

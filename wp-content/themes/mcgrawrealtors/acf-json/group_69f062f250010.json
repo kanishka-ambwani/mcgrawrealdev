@@ -1,0 +1,49 @@
+{
+    "key": "group_69f062f250010",
+    "title": "Template - Cities",
+    "fields": [
+        {
+            "key": "field_69f062f76b263",
+            "label": "Page Title",
+            "name": "bst_var_cities_page_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "If this field is empty, use the page title as the name. <br>\r\nUse &lt;span&gt; For Italic &lt;\/span&gt;",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates\/template-cities.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1777361968
+}

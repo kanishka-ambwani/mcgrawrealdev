@@ -1,0 +1,97 @@
+:root {
+	/* Line Height */
+
+	--line_height_xsmall: 1;
+	--line_height_small: 1.1;
+	--line_height_medium: 1.3;
+	--line_height_large: 1.4;
+	--line_height_xlarge: 1.5;
+	--line_height_105per: 105%;
+	--line_height_110per: 110%;
+	--line_height_115per: 115%;
+	--line_height_120per: 120%;
+	--line_height_125per: 125%;
+	--line_height_130per: 130%;
+	--line_height_140per: 140%;
+	--line_height_160per: 160%;
+
+	/* Letter Spacing */
+	--letter_spacing_xsmall: 0px;
+	--letter_spacing_small: -0.5px;
+	--letter_spacing_medium: normal;
+	--letter_spacing_large: 1px;
+	--letter_spacing_xlarge: 1.5px;
+
+
+	/* Border Radius */
+	--border_radius_small: 1px;
+	--border_radius_medium: 2px;
+	--border_radius_large: 4px;
+
+	// Heading Line Heights
+	--lh-heading-base: 1.05;
+	--lh-heading-1: 1.05;
+	--lh-heading-2: 1.05;
+	--lh-heading-3: 1.05;
+	--lh-heading-4: 1.05;
+	--lh-heading-5: 1.05;
+	--lh-heading-6: 1.05;
+
+	// Heading Letter Spacing
+	--ls-heading-base: 0;
+	--ls-heading-1: 0;
+	--ls-heading-2: 0;
+	--ls-heading-3: 0;
+	--ls-heading-4: 0;
+	--ls-heading-5: 0;
+	--ls-heading-6: 0;
+
+	// Script Heading Letter Spacing (Parslay font)
+	--ls-heading-1s: -0.02em;
+	--ls-heading-2s: -0.02em;
+
+	// Label Line Heights
+	--lh-label-base: 1.3;
+	--lh-label-huge: 1.3;
+	--lh-label-6xl: 1.3;
+	--lh-label-4xl: 1.3;
+	--lh-label-2xl: 1.3;
+	--lh-label-xl: 1.3;
+	--lh-label-l: 1.3;
+	--lh-label-m: 1.3;
+	--lh-label-s: 1.3;
+	--lh-label-xs: 1.3;
+	--lh-label-2xs: 1.3;
+	--lh-label-3xs: 1.3;
+
+	// Caps Label Line Heights & Letter Spacing (LEMON MILK)
+	--lh-label-caps-l: 1.3;
+	--lh-label-caps-s: 1.3;
+	--lh-label-caps-xs: 1.3;
+	--lh-label-caps-2xs: 1.3;
+
+	--ls-label-base: 0;
+	--ls-label-caps-l: 0.1em;
+	--ls-label-caps-l-mobile: 0.2em;
+	--ls-label-caps-s: 0.2em;
+	--ls-label-caps-xs: 0.2em;
+	--ls-label-caps-2xs: 0.14em;
+
+	// Body Line Heights
+	--lh-text-huge-plus: 1.35;
+	--lh-text-huge: 1.6;
+	--lh-text-4xl: 1.4;
+	--lh-text-2xl: 1.4;
+	--lh-text-m-medium: 1.6;
+	--lh-text-m-medium-mobile: 1.4;
+	--lh-text-m: 1.6;
+	--lh-text-s: 1.5;
+	--lh-text-s-mobile: 1.4;
+
+	// Body Letter Spacing
+	--ls-text-base: 0;
+
+	/* Spacing */
+	--spacing-bottom: clamp(-491px, calc(-30.6875rem + ((1vw - 7.68px) * 38.6598)), -266px);
+	--spacing-bottom-middle: -260px;
+}

@@ -1,0 +1,12 @@
+@use "spacing" as spacing;
+@use "fonts_size" as typography;
+@use "colors" as colors;
+@use "utilities" as utilities;
+
+
+:root {
+	// Global theme font.
+	--font-primary: "Epilogue", sans-serif;
+	--font-secondary: "Parslay", sans-serif;
+	--font-tertiary: "LEMON MILK", sans-serif;
+}

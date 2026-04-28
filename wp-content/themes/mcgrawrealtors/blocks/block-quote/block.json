@@ -1,0 +1,25 @@
+{
+	"name": "acf/block-quote",
+	"title": "Block Quote",
+	"description": "A custom Block Quote block.",
+	"category": "theme-blocks",
+	"icon": "format-quote",
+	"keywords": ["block-quote"],
+	"supports": {
+        "align": true,
+        "anchor": true
+    },
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "block-block-quote.php"
+	},
+	"example": {
+		"attributes": {
+			"mode": "preview",
+			"data": {
+				"preview": "preview-block-quote.webp"
+			}
+		}
+	},
+	"align": "full"
+}

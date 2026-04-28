@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Blog – Resources &amp; Insights</title>
+	<link rel="stylesheet" href="../assets/build/styles.min.css" />
+</head>
+
+<body>
+
+	<main id="main-content" class="main-section">
+		<div id="page-section" class="page-section">
+
+			<!-- Hero placeholder -->
+			<section id="hero-section" class="hero-section hero-section-default container-1260"
+				aria-label="Hero section" style="background-color: #eee;">
+				<div class="wrapper">
+					<div class="gl-s156"></div>
+					<div class="gl-s156"></div>
+				</div>
+			</section>
+
+			<div class="gl-s72"></div>
+
+			<!-- ════════════════════════════════════════════ -->
+			<!-- Blog Category + Listing                      -->
+			<!-- ════════════════════════════════════════════ -->
+			<section class="blog-listing container-1260" aria-labelledby="blog-listing-heading">
+				<div class="wrapper">
+
+					<div class="blog-category-block">
+
+						<!-- ── Category heading (visible desktop) ──────── -->
+						<h2 id="blog-listing-heading" class="blog-category-block__heading md-none">Categories</h2>
+
+						<div class="gl-s30 md-none"></div>
+
+						<!-- ── Category navigation (desktop pills + mobile disclosure) ── -->
+						<nav class="blog-nav" aria-label="Blog categories">
+
+							<!-- Desktop pill list (hidden on mobile via CSS) -->
+							<div class="nav-ctn md-none">
+								<ul>
+									<li><a href="#" class="active" aria-current="page">All</a></li>
+									<li><a href="#">Healthcare Industry Insights</a></li>
+									<li><a href="#">Career Tips &amp; Guides for Healthcare Professionals</a></li>
+									<li><a href="#">Client and Partner Resources</a></li>
+									<li><a href="#">Life as a Travel or Locum Tenens Professional</a></li>
+									<li><a href="#">Healthcare Staffing Agency Updates</a></li>
+									<li><a href="#">Healthcare Staffing &amp; Trends</a></li>
+									<li><a href="#">Compliance &amp; Credentialing</a></li>
+								</ul>
+							</div>
+
+							<!-- Mobile disclosure widget (hidden on desktop via CSS) -->
+							<div class="tab-dropdown">
+								<button class="dropdown-toggle" id="category-dropdown-btn" type="button"
+									aria-expanded="false" aria-controls="category-dropdown-menu">Select
+									category</button>
+
+								<ul id="category-dropdown-menu" class="dropdown-menu" hidden>
+									<li><a href="#" aria-current="page">All</a></li>
+									<li><a href="#">Healthcare Industry Insights</a></li>
+									<li><a href="#">Career Tips &amp; Guides for Healthcare Professionals</a></li>
+									<li><a href="#">Client and Partner Resources</a></li>
+									<li><a href="#">Life as a Travel or Locum Tenens Professional</a></li>
+									<li><a href="#">Healthcare Staffing Agency Updates</a></li>
+									<li><a href="#">Healthcare Staffing &amp; Trends</a></li>
+									<li><a href="#">Compliance &amp; Credentialing</a></li>
+								</ul>
+							</div>
+
+						</nav>
+
+
+						<div class="gl-s72"></div>
+
+
+						<div class="pagination-container">
+							<div class="desktop-pages">
+								<button id="desktopPrev" class="arrow-btn"></button>
+								<div id="paginationList" class="pagination-list"><button
+										class="page-btn active">1</button><button class="page-btn">2</button><button
+										class="page-btn">3</button><button class="page-btn">4</button><span
+										class="dots">...</span><button class="page-btn">26</button></div>
+								<button id="desktopNext" class="arrow-btn"></button>
+							</div>
+
+							<!-- Mobile Pagination -->
+							<div class="mobile-pagination">
+								<button id="prevBtn" class="arrow-btn"></button>
+								<button id="pageTrigger" class="page-trigger">1/26</button>
+								<button id="nextBtn" class="arrow-btn"></button>
+							</div>
+
+							<!-- Mobile Popup -->
+							<div id="paginationPopup" class="pagination-popup">
+								<!-- add active on click  -->
+								<div class="popup-body">
+									<div id="popupGrid" class="popup-grid"><button
+											class="page-btn active">1</button><button class="page-btn">2</button><button
+											class="page-btn">3</button><button class="page-btn">4</button><button
+											class="page-btn">5</button><button class="page-btn">6</button><button
+											class="page-btn">7</button><button class="page-btn">8</button><button
+											class="page-btn">9</button><button class="page-btn">10</button><button
+											class="page-btn">11</button><button class="page-btn">12</button><button
+											class="page-btn">13</button><button class="page-btn">14</button><button
+											class="page-btn">15</button><button class="page-btn">16</button><button
+											class="page-btn">17</button><button class="page-btn">18</button><button
+											class="page-btn">19</button><button class="page-btn">20</button><button
+											class="page-btn">21</button><button class="page-btn">22</button><button
+											class="page-btn">23</button><button class="page-btn">24</button><button
+											class="page-btn">25</button><button class="page-btn">26</button>
+									</div>
+									<button id="popupPrev" class="arrow-btn"></button>
+									<button id="popupNext" class="arrow-btn"></button>
+								</div>
+							</div>
+						</div>
+
+
+					</div><!-- /.blog-category-block -->
+
+					<div class="gl-s72"></div>
+
+					<!-- ── Pagination ────────────────────────────────── -->
+					<nav class="pagination" aria-label="Blog pagination">
+						<span class="current" aria-current="page" aria-label="Page 1, current">1</span>
+						<a href="#" class="inactive" aria-label="Go to page 2">2</a>
+						<a href="#" class="inactive" aria-label="Go to page 3">3</a>
+						<a href="#" class="inactive" aria-label="Go to page 4">4</a>
+						<a href="#" class="inactive" aria-label="Go to page 5">5</a>
+						<a href="#" class="inactive" aria-label="Go to page 6">6</a>
+					</nav>
+
+					<div class="gl-s128"></div>
+
+				</div>
+			</section>
+
+		</div>
+	</main>
+
+	<script type="text/javascript" src="../assets/src/js/vendors/jquery.min.js"></script>
+	<script type="text/javascript" src="../assets/build/scripts.min.js"></script>
+	<script type="text/javascript" src="../assets/src/js/header/topbar.js"></script>
+	<script type="text/javascript" src="../assets/src/js/partials/toc.js"></script>
+
+</body>
+
+</html>

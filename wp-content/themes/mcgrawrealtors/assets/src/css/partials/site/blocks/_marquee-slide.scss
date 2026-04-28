@@ -1,0 +1,157 @@
+@use "../../variables/breakpoints" as bp;
+
+// ============================================================
+//  Marquee Slide Block
+// ============================================================
+
+.marquee-slide {
+
+    &__track {
+        width: 100vw;
+        margin-left: calc(-50vw + 50%);
+    }
+
+    &__slider {
+        overflow: hidden;
+        width: 100%;
+        position: relative;
+        z-index: 1;
+        height: clamp(383px, calc(23.9375rem + ((1vw - 7.68px) * 2.921)), 400px);
+        cursor: grab;
+
+        &:active {
+            cursor: grabbing;
+        }
+    }
+
+    &__wrapper {
+        counter-reset: ms-count;
+        display: flex;
+        z-index: 1;
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    &__item {
+        counter-increment: ms-count;
+        position: absolute;
+        z-index: 1;
+        top: 0;
+        left: 0;
+        width: clamp(305px, calc(19.0625rem + ((1vw - 7.68px) * 66.1512)), 690px);
+        height: 100%;
+        overflow: hidden;
+        border-radius: 4px;
+        background: var(--ms-slide-bg);
+
+        &.is-visible {
+            .marquee-slide__card {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    }
+
+    &__media {
+        z-index: 1;
+        display: block;
+        user-select: none;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        pointer-events: none;
+        transform-origin: center;
+
+        &-img {
+            position: absolute;
+            z-index: 1;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            vertical-align: middle;
+            transform-origin: center;
+        }
+    }
+
+    &__card {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        right: 20px;
+        z-index: 2;
+        border-radius: 4px;
+        overflow: hidden;
+        background: var(--ms-card-bg);
+        width: max-content;
+        transform: translateY(100%);
+        opacity: 0;
+        transition:
+            transform 0.6s ease,
+            opacity 0.6s ease;
+
+        @media (prefers-reduced-motion: reduce) {
+            transition: none;
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        @include bp.max(lg) {
+            width: auto;
+        }
+    }
+
+    &__counter {
+        background-color: var(--ms-card-bg-accent);
+        padding: 16px;
+
+        @include bp.max(md) {
+            padding: 7px 12px 10px;
+        }
+    }
+
+    &__counter-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+    }
+
+    &__counter-number {
+        color: var(--ms-counter-color);
+        align-self: center;
+        flex: 0 0 auto;
+        margin-bottom: 0;
+    }
+
+    &__counter-label {
+        color: var(--ms-text-on-accent);
+        flex: 0 0 205px;
+
+        @include bp.max(md) {
+            flex: 1 0 0;
+        }
+    }
+
+    &__info {
+        padding: 8px 16px 12px;
+
+        @include bp.max(md) {
+            padding: 9px 12px 7px;
+        }
+    }
+
+    &__info-title {
+        // Typography class applied via global utility; intentionally empty
+    }
+
+    &__info-subtitle {
+        // Typography class applied via global utility; intentionally empty
+    }
+}

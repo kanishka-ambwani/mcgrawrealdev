@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Stats Block – Counter</title>
+	<meta name="description" content="Animated statistics counter block showcasing key metrics." />
+	<link rel="stylesheet" href="../assets/build/styles.min.css" />
+</head>
+
+<body>
+
+	<main id="main-content" class="main-section">
+		<div id="page-section" class="page-section">
+
+			<!-- Hero placeholder -->
+			<section id="hero-section" class="hero-section hero-section-default container-1260" aria-label="Hero"
+				style="background-color: #eee;">
+				<div class="wrapper">
+					<div class="gl-s156"></div>
+				</div>
+			</section>
+
+			<div class="gl-s72"></div>
+
+			<!-- Stats / Counter block -->
+			<section class="stats-block container-1260" aria-label="Key statistics">
+				<div class="wrapper">
+					<h2 class="stats-block__title heading-2 mb-0">
+						Stats <span>Block</span>
+					</h2>
+
+					<div class="gl-s48"></div>
+
+					<!-- Counter grid -->
+					<div class="stats-block__list" role="list">
+
+						<div class="stats-block__item">
+							<div class="stats-block__content">
+								<!--
+									aria-label gives AT the full value immediately;
+									the animated <span> updates live via aria-live
+									on the JS side (or aria-label on the parent h3).
+								-->
+								<h3 class="stats-block__number heading-1 head-bold mb-0 counter-number"
+									data-target="240" aria-label="240 percent">
+									<span class="count" aria-hidden="true">0</span>%
+								</h3>
+
+								<div class="gl-s24"></div>
+
+								<div class="stats-block__description">
+									Condimentum magna sem aptent habitant dictum penatibus
+								</div>
+							</div>
+						</div>
+
+						<div class="stats-block__item">
+							<div class="stats-block__content">
+								<h3 class="stats-block__number heading-1 head-bold mb-0 counter-number" data-target="24"
+									aria-label="24 thousand">
+									<span class="count" aria-hidden="true">0</span>K
+								</h3>
+
+								<div class="gl-s24"></div>
+
+								<div class="stats-block__description">
+									Facilisi molestie habitasse cubilia vehicula adipiscing sagittis quam
+								</div>
+							</div>
+						</div>
+
+						<div class="stats-block__item">
+							<div class="stats-block__content">
+								<h3 class="stats-block__number heading-1 head-bold mb-0 counter-number"
+									data-target="32450" aria-label="32,450">
+									<span class="count" aria-hidden="true">0</span>
+								</h3>
+
+								<div class="gl-s24"></div>
+
+								<div class="stats-block__description">
+									Urna lacinia dignissim gravida quam euismod dis ultricies pellentesque
+								</div>
+							</div>
+						</div>
+
+					</div><!-- /.stats-block__list -->
+				</div>
+			</section>
+
+			<div class="gl-s128"></div>
+
+		</div><!-- /#page-section -->
+	</main><!-- /#main-content -->
+
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+	<script type="text/javascript" src="../assets/build/scripts.min.js"></script>
+	<script type="text/javascript" src="../assets/src/js/header/topbar.js"></script>
+	<script type="text/javascript" src="../blocks/stats/stats.js"></script>
+
+</body>
+
+</html>

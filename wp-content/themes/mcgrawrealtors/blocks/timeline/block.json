@@ -1,0 +1,27 @@
+{
+	"name": "acf/timeline",
+	"title": "Timeline",
+	"description": "A custom Timeline block.",
+	"editorScript": ["block-timeline"],
+	"script": ["block-timeline"],
+	"category": "theme-blocks",
+	"icon": "backup",
+	"keywords": ["timeline"],
+	"supports": {
+		"align": true,
+		"anchor": true
+	},
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "block-timeline.php"
+	},
+	"example": {
+		"attributes": {
+			"mode": "preview",
+			"data": {
+				"preview": "timeline-preview.webp"
+			}
+		}
+	},
+	"align": "full"
+}

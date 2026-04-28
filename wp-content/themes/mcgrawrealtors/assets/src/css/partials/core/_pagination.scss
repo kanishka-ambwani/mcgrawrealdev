@@ -1,0 +1,113 @@
+.page-section .pagination,
+.pagination {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	justify-content: center;
+	margin: 0;
+	text-align: center;
+
+	a,
+	a:visited,
+	span.current,
+	.arrow-btn,
+	.dots {
+		align-items: center;
+		background-color: var(--gb_pagination_bgcolor);
+		border-radius: 50%;
+		color: var(--gb_pagination_color);
+		display: flex;
+		height: clamp(40px, 2.5rem + (1vw - 7.68px) * 0.688, 44px);
+		justify-content: center;
+		padding: 13px 0 12px;
+		text-decoration: none;
+		width: clamp(40px, 2.5rem + (1vw - 7.68px) * 0.688, 44px);
+		text-decoration: none;
+		font-family: var(--font-primary);
+		font-size: var(--gb_font_size_label-xs);
+		font-weight: 500;
+		line-height: var(--lh-label-xs);
+		letter-spacing: var(--ls-label-base);
+		border: 1px solid var(--gb_pagination_border);
+
+		img {
+			transition: all 0.3s ease-in-out;
+		}
+
+		&:hover {
+			background-color: var(--gb_pagination_bgcolor_hover);
+			color: var(--gb_pagination_color_hover);
+
+			img {
+				opacity: 0.3;
+			}
+		}
+	}
+
+	.active,
+	span.current {
+		background-color: var(--gb_pagination_first_bgcolor);
+		color: rgba(60, 61, 63, 0.5);
+
+		&:hover {
+			background-color: var(--gb_pagination_bgcolor_hover);
+			color: var(--gb_pagination_color_current);
+		}
+	}
+
+	span.page-number {
+		line-height: 1;
+	}
+
+	>span.current {
+		border: none;
+
+		&:hover {
+			background-color: var(--gb_pagination_first_bgcolor);
+			color: var(--gb_pagination_first_color);
+		}
+	}
+}
+
+.pagination-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	justify-content: flex-start;
+}
+
+.arrow-btn {
+	align-items: center;
+	background-color: var(--gb_pagination_bgcolor);
+	border-radius: 50%;
+	color: var(--gb_pagination_color);
+	display: flex;
+	height: clamp(40px, 2.5rem + (1vw - 7.68px) * 0.688, 44px);
+	justify-content: center;
+	padding: 13px 0 12px;
+	text-decoration: none;
+	width: clamp(40px, 2.5rem + (1vw - 7.68px) * 0.688, 44px);
+	text-decoration: none;
+	font-family: var(--font-primary);
+	font-size: var(--gb_font_size_label-xs);
+	font-weight: 500;
+	line-height: var(--lh-label-xs);
+	letter-spacing: var(--ls-label-base);
+	border: 1px solid var(--gb_pagination_border);
+
+	&:hover {
+		background-color: var(--gb_pagination_bgcolor_hover);
+
+		img {
+			opacity: 0.3;
+		}
+	}
+
+	&.disabled {
+		pointer-events: none;
+
+		img {
+			opacity: 0.3;
+		}
+	}
+}

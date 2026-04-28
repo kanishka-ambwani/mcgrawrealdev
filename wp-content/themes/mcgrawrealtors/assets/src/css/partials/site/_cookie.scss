@@ -1,0 +1,71 @@
+.cky-consent-container,
+.cky-footer-wrapper {
+    .cky-notice {
+        .cky-title {
+            font-family: "Poppins", arial, sans-serif !important;
+            text-transform: uppercase;
+        }
+    }
+
+    .cky-notice-btn-wrapper,
+    .cky-prefrence-btn-wrapper {
+        .cky-btn {
+            border-radius: 0;
+            justify-content: center;
+            border: 1px solid;
+            opacity: 1 !important;
+            font-family: "Poppins", arial, sans-serif !important;
+            text-transform: uppercase;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: bold;
+            letter-spacing: 0;
+            line-height: 140%;
+            text-align: center;
+            text-decoration: none;
+            transition: 0.35s;
+            height: clamp(36px, calc(2.25rem + ((1vw - 7.68px) * 1.3746)), 44px) !important;
+
+            &:hover {
+                background: #000 !important;
+                border-color: #000 !important;
+                color: #fff !important;
+            }
+
+            &.cky-btn-accept {
+                background: #000 !important;
+                border-color: #000 !important;
+                color: #fff !important;
+
+                &:hover {
+                    background: red !important;
+                    border-color: red !important;
+                    color: #fff !important;
+                }
+            }
+
+            &.cky-btn-reject {
+                border-color: #000 !important;
+                color: #000 !important;
+
+                &:hover {
+                    background: #000 !important;
+                    border-color: #000 !important;
+                    color: #fff !important;
+                }
+            }
+
+            &.cky-btn-customize,
+            &.cky-btn-preferences {
+                border-color: #000 !important;
+                color: #000 !important;
+
+                &:hover {
+                    background: #000 !important;
+                    border-color: #000 !important;
+                    color: #fff !important;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,260 @@
+:root {
+
+	// ─── NEUTRAL ──────────────────────────────────────────────────────────────
+	--gb_neutral_black: #1D1D1D;
+	--gb_white: #ffffff;
+	--gb_transparent: transparent;
+
+	// Black opacity variants
+	--gb_black_30: rgba(29, 29, 29, 0.3);
+	--gb_black_20: rgba(29, 29, 29, 0.2);
+	--gb_black_10: rgba(29, 29, 29, 0.1);
+	--gb_black_05: rgba(29, 29, 29, 0.05);
+
+	// ─── PRIMARY ──────────────────────────────────────────────────────────────
+	--gb_primary_green: #004813;
+	--gb_lime_green: #AFD13C;
+	--gb_grey_green: #EDF1E9;
+	--gb_lime_dark_green: #97BF0D;
+	--gb_dark_green: #04631D;
+
+	// ─── SECONDARY ────────────────────────────────────────────────────────────
+	--gb_color_charcoal: #3c3d3e;
+	--gb_creme_green: #F5FBE1;
+	--gb_color_olive_green: #7e9c80;
+
+	// ─── LEGACY / SYSTEM ──────────────────────────────────────────────────────
+	--gb_black_1: #14191f;
+	--gb_black_2: #606364;
+	--gb_white_1: #f1f1f1;
+	--gb_color_secondary: #3C3D3F;
+	--gb_gray: #e0e0e0;
+	--gb_gray_1: #e6e6e6;
+	--gb_gray_2: #eee;
+	--gb_red: #ff0000;
+	--gb_sea_green: #04c3b4;
+	--gb_success: #198754;
+	--gb_info: #0dcaf0;
+	--gb_warning: #ffc107;
+	--gb_danger: #dc3545;
+	--gb_light: #f8f9fa;
+	--gb_dark: #212529;
+	--gb_signal: #d14b3c;
+	--gb_signal_bg: #fbede9;
+
+	// ─── TEXT ─────────────────────────────────────────────────────────────────
+	--gb_regular_text: var(--gb_black);
+	--gb_dark_text: var(--gb_black);
+	--gb_white_text: var(--gb_white);
+	--gb_light_text: var(--gb_charcoal);
+	--gb_body_color: var(--gb_black);
+	--gb_body_bg: var(--gb_white);
+	--gb_text_strong: var(--gb_black);
+	--gb_caption: var(--gb_charcoal);
+
+	// ─── TYPOGRAPHY COLOR TOKENS ──────────────────────────────────────────────
+	// Headings
+	--color-heading-primary: var(--gb_black);
+	--color-heading-link: var(--gb_black);
+	--color-heading-link-hover: var(--gb_charcoal);
+	--gb_heading_color: var(--color-heading-primary);
+	--gb_heading_link_color: var(--color-heading-link);
+	--gb_heading_link_color_hover: var(--color-heading-link-hover);
+
+	// Body
+	--color-body-primary: var(--gb_black);
+	--color-body-secondary: var(--gb_charcoal);
+
+	// Labels
+	--color-label-primary: var(--gb_black);
+
+	// ─── LINKS ────────────────────────────────────────────────────────────────
+	--gb_link_color: var(--gb_primary_green);
+	--gb_link_color_hover: var(--gb_charcoal);
+	--gb_link_border_color: var(--gb_primary_green);
+	--gb_link_border_color_hover: var(--gb_charcoal);
+
+	// ─── LISTS ────────────────────────────────────────────────────────────────
+	--gb_list_ul_marker_color: var(--gb_primary_green);
+	--gb_list_ol_marker_color: var(--gb_primary_green);
+
+	// ─── BLOCKQUOTE ───────────────────────────────────────────────────────────
+	--gb_blockquote_color: var(--gb_regular_text);
+	--gb_blockquote_border_color: var(--gb_regular_text);
+	--gb_quote_color: var(--gb_regular_text);
+	--gb_blockqoute_cite_color: var(--gb_light_text);
+
+	// ─── TABLES ───────────────────────────────────────────────────────────────
+	--gb_table_border_color: var(--gb_black_30);
+	--gb_table_head_border_color: var(--gb_dark_text);
+	--gb_table_foot_border_color: var(--gb_dark_text);
+
+	// ─── FORMATTING ───────────────────────────────────────────────────────────
+	--gb_strong_color: var(--gb_regular_text);
+	--gb_underline_border_color: var(--gb_regular_text);
+	--gb_abbr_border_color: var(--gb_regular_text);
+	--gb_delete_color: var(--gb_danger);
+	--gb_insert_color: var(--gb_success);
+	--gb_insert_border_color: var(--gb_success);
+
+	// ─── CODE ─────────────────────────────────────────────────────────────────
+	--gb_code_color: var(--gb_white_text);
+	--gb_code_bgcolor: var(--gb_dark_text);
+	--gb_pre_color: var(--gb_white_text);
+	--gb_pre_bgcolor: var(--gb_dark_text);
+	--gb_mark_bgcolor: var(--gb_dark_text);
+	--gb_mark_color: var(--gb_white_text);
+
+	// ─── GRAPHICAL ────────────────────────────────────────────────────────────
+	--gb_hr_color: var(--gb_black_20);
+
+	// ─── BORDERS ──────────────────────────────────────────────────────────────
+	--gb_border: var(--gb_black_30);
+	--gb_border_1: var(--gb_charcoal);
+	--gb_border_2: var(--gb_black_20);
+	--gb_border_3: var(--gb_gray);
+	--gb_color_background: var(--gb_white);
+	--gb_color_on_background: var(--gb_black);
+	--gb_highlight_color: var(--gb_white);
+	--gb_highlight_bg: var(--gb_primary_green);
+
+	// ─── FORM FIELDS ──────────────────────────────────────────────────────────
+	--gb_input_color: var(--gb_regular_text);
+	--gb_input_bg: var(--gb_grey_green);
+	--gb_input_border_color: var(--gb_border);
+	--gb_input_focus_color: var(--gb_black);
+	--gb_input_focus_bgcolor: var(--gb_white);
+	--gb_input_focus_border_color: var(--gb_border_2);
+	--gb_disabled_input_bgcolor: var(--gb_black_05);
+	--gb_disabled_input_border_color: var(--gb_charcoal);
+	--gb_placeholder_color: var(--gb_light_text);
+	--gb_range_track_bgcolor: var(--gb_grey_green);
+	--gb_range_thumb_bgcolor: var(--gb_primary_green);
+	--gb_color_field_border_color: var(--gb_border);
+	--gb_color_field_bgcolor: var(--gb_grey_green);
+	--gb_radio_color: var(--gb_regular_text);
+	--gb_radio_border_color: var(--gb_border);
+	--gb_radio_bgcolor: var(--gb_white);
+	--gb_radio_after_bgcolor: var(--gb_primary_green);
+	--gb_checkbox_color: var(--gb_regular_text);
+	--gb_checkbox_border_color: var(--gb_border);
+	--gb_checkbox_bgcolor: var(--gb_white);
+	--gb_checkbox_after_bgcolor: var(--gb_primary_green);
+	--gb_progress_bgcolor: var(--gb_grey_green);
+	--gb_progress_value_bgcolor: var(--gb_primary_green);
+	--gb_meter_bgcolor: var(--gb_grey_green);
+	--gb_meter_value_bgcolor: var(--gb_primary_green);
+
+	// ─── BUTTONS ──────────────────────────────────────────────────────────────
+	--gb_button_color: var(--gb_white_text);
+	--gb_button_bgcolor: var(--gb_primary_green);
+	--gb_button_color_hover: var(--gb_white);
+	--gb_button_bgcolor_hover: var(--gb_lime_dark_green);
+	--gb_button_border_color: var(--gb_primary_green);
+	--gb_button_border_color_hover: var(--gb_charcoal);
+	--gb_reset_button_bgcolor: var(--gb_button_bgcolor);
+	--gb_reset_button_color: var(--gb_white_text);
+	--gb_theme_btn_color: var(--gb_button_color);
+	--gb_theme_btn_bgcolor: var(--gb_button_bgcolor);
+	--gb_theme_btn_color_hover: var(--gb_button_color_hover);
+	--gb_theme_btn_bgcolor_hover: var(--gb_button_bgcolor_hover);
+	--gb_theme_btn_border_color: var(--gb_button_border_color);
+	--gb_theme_btn_border_color_hover: var(--gb_button_border_color_hover);
+
+	// ─── ERRORS & CONFIRMATION ────────────────────────────────────────────────
+	--gb_valiation_error_bg_color: var(--gb_signal_bg);
+	--gb_valiation_message_color: var(--gb_danger);
+	--gb_error_field_border_color: var(--gb_danger);
+	--gb_valiation_error_color: var(--gb_danger);
+	--gb_confirmation_message_bgcolor: #e8f5e9;
+	--gb_confirmation_message_color: var(--gb_dark_text);
+	--gb_confirmation_message_border_color: var(--gb_success);
+	--gb_required_text_color: var(--gb_danger);
+	--gb_invalid_error_border_color: var(--gb_danger);
+	--gb_hubspot_error_label_color: var(--gb_danger);
+	--gb_hubspot_required_color: var(--gb_danger);
+	--gb_fileupload_rule_color: var(--gb_light_text);
+	--gb_error_menu_color: var(--gb_dark_text);
+
+	// ─── ACCESSIBILITY ────────────────────────────────────────────────────────
+	--gb_acc_btn_color: var(--gb_white_text);
+	--gb_acc_btn_bgcolor: var(--gb_primary_green);
+	--gb_acc_btn_shadow: var(--gb_danger);
+
+	// ─── COMMENTS ─────────────────────────────────────────────────────────────
+	--gb_comments_reply_btn_bgcolor: var(--gb_primary_green);
+	--gb_comments_reply_btn_color: var(--gb_white_text);
+	--gb_comments_reply_btn_bgcolor_hover: var(--gb_charcoal);
+	--gb_comments_reply_btn_color_hover: var(--gb_white_text);
+	--gb_comment_meta_color: var(--gb_dark_text);
+	--gb_comment_metadata_color: var(--gb_light_text);
+	--gb_comments_list_border_color: var(--gb_border);
+	--gb_widget_comments_meta_color: var(--gb_light_text);
+
+	// ─── PAGINATION ───────────────────────────────────────────────────────────
+	--gb_pagination_bgcolor: var(--gb_white);
+	--gb_pagination_color: var(--gb_color_charcoal);
+	--gb_pagination_color_hover: var(--gb_color_charcoal);
+	--gb_pagination_bgcolor_hover: var(--gb_transparent);
+	--gb_pagination_bgcolor_current: var(--gb_color_charcoal);
+	--gb_pagination_color_current: var(--gb_color_charcoal);
+	--gb_pagination_first_bgcolor: var(--gb_transparent);
+	--gb_pagination_first_color: var(--gb_color_charcoal);
+	--gb_pagination_border: var(--gb_black_10);
+
+	// ─── WIDGETS ──────────────────────────────────────────────────────────────
+	--gb_widget_latest_post_meta_color: var(--gb_danger);
+	--gb_widget_rss_feed_meta_color: var(--gb_danger);
+	--gb_widget_search_button_color: var(--gb_black);
+	--gb_wp_table_block_stripe_bg_color: var(--gb_grey_green);
+
+	// ─── BREADCRUMBS ──────────────────────────────────────────────────────────
+	--gb_breadcrumb_color: var(--gb_black);
+	--gb_breadcrumb_link_color: var(--gb_black);
+	--gb_breadcrumb_border_color: transparent;
+	--gb_breadcrumb_border_color_hover: var(--gb_black);
+	--gb_breadcrumb_span_color: var(--gb_black);
+
+	// ─── HEADER ───────────────────────────────────────────────────────────────
+	--gb_header_bgcolor: var(--gb_transparent);
+	--gb_header_color: var(--gb_black);
+	--gb_header_color_hover: var(--gb_primary_green);
+	--gb_header_bgcolor_sticky: var(--gb_white);
+	--gb_header_nav_border_color: var(--gb_black);
+	--gb_header_submenu_bgcolor: var(--gb_grey_green);
+	--gb_header_submenu_color: var(--gb_header_color);
+	--gb_header_submenu_color_hover: var(--gb_primary_green);
+	--gb_header_mobile_color: var(--gb_black);
+	--gb_header_mobile_submenu_color: var(--gb_black);
+	--gb_nav_overlay_bgcolor: var(--gb_white);
+	--gb_mobile_nav_icon_bgcolor: var(--gb_black);
+	--gb_abbr_border: var(--gb_black);
+
+	// ─── TOP BAR ──────────────────────────────────────────────────────────────
+	--gb_topbar_bgcolor: var(--gb_primary_green);
+	--gb_topbar_color: var(--gb_white);
+	--gb_topbar_link_color: var(--gb_white);
+
+	// ─── FOOTER ───────────────────────────────────────────────────────────────
+	--gb_footer_bgcolor: var(--gb_black);
+	--gb_footer_color: var(--gb_white_text);
+	--gb_footer_color_hover: var(--gb_lime_green);
+	--gb_f_nav_color: var(--gb_footer_color);
+	--gb_f_nav_color_hover: var(--gb_footer_color_hover);
+	--gb_f_nav_border_color: var(--gb_footer_color);
+	--gb_f_nav_border_color_hover: var(--gb_footer_color_hover);
+	--gb_copyright_color: var(--gb_white_text);
+	--gb_legal_nav_color: var(--gb_white_text);
+	--gb_legal_nav_border_color: var(--gb_white_text);
+	--gb_legal_nav_border_color_hover: var(--gb_lime_green);
+	--gb_legal_text_color: var(--gb_white_text);
+
+	// ─── CONTAINERS ───────────────────────────────────────────────────────────
+	--gb_ctn_black: var(--gb_black);
+	--gb_ctn_green: var(--gb_primary_green);
+	--gb_ctn_lime: var(--gb_lime_green);
+	--gb_ctn_grey_green: var(--gb_grey_green);
+	--gb_ctn_charcoal: var(--gb_charcoal);
+	--gb_ctn_creme: var(--gb_creme_green);
+	--gb_ctn_olive: var(--gb_olive_green);
+}

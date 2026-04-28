@@ -1,0 +1,25 @@
+{
+	"name": "acf/theme-quote",
+	"title": "Theme Quote",
+	"description": "A slider block with quotes.",
+	"category": "theme-blocks",
+	"icon": "format-quote",
+	"keywords": ["quotes"],
+	"supports": {
+        "align": true,
+        "anchor": true
+    },
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "block-theme-quote.php"
+	},
+	"example": {
+		"attributes": {
+			"mode": "preview",
+			"data": {
+				"preview": "theme-quote-preview.webp"
+			}
+		}
+	},
+	"align": "full"
+}

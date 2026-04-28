@@ -1,0 +1,25 @@
+{
+	"name": "acf/contact-info",
+	"title": "Contact Info",
+	"description": "A block to display contact information.",
+	"category": "theme-blocks",
+	"icon": "location-alt",
+	"keywords": ["contact", "info"],
+	"supports": {
+        "align": true,
+        "anchor": true
+    },
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "block-contact-info.php"
+	},
+	"example": {
+		"attributes": {
+			"mode": "preview",
+			"data": {
+				"preview": "contact-info-preview.webp"
+			}
+		}
+	},
+	"align": "full"
+}

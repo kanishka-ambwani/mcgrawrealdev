@@ -1,0 +1,218 @@
+@use "../../variables/breakpoints" as bp;
+
+// ============================================================
+// Image Alongside Text Block  —  BEM + Project Variables
+// ============================================================
+
+.iot-block {
+
+	// ── Row (flex wrapper) ───────────────────────────────────
+	&__row {
+		align-items: center; // default: vertically centred
+		column-gap: clamp(32px, calc(2rem + ((1vw - 7.68px) * 2.3733)), 48px);
+		display: flex;
+
+		@include bp.max(lg) {
+			column-gap: 0;
+			flex-wrap: wrap;
+			row-gap: var(--gb_space_13); // 52px → 96px responsive
+		}
+	}
+
+	// ── Shared column base ───────────────────────────────────
+	&__col {
+		// min-width: 0; // prevent flex blowout
+	}
+
+	// ── Image column ─────────────────────────────────────────
+	&__col--left {
+		flex: 1 1 clamp(470px, calc(29.375rem + ((1vw - 9.91px) * 30.6407)), 580px);
+		max-width: clamp(470px, calc(29.375rem + ((1vw - 9.91px) * 30.6407)), 580px);
+
+		// @include bp.max(lg) {
+		// 	flex: 1 0 0;
+		// 	max-width: 100%;
+		// }
+
+		@include bp.max(lg) {
+			flex: 100% 0 0;
+			max-width: 100%;
+			order: 2;
+		}
+	}
+
+	// ── Content column ───────────────────────────────────────
+	&__col--right {
+		flex: 1 0 0;
+
+		@include bp.max(lg) {
+			flex: 100% 0 0;
+			max-width: 100%;
+		}
+	}
+
+	// ── Circular image mask ──────────────────────────────────
+	&__image-mask {
+		border-radius: 10px;
+		width: 100%;
+		height: auto;
+		aspect-ratio: 58 / 46;
+		display: flex;
+		flex-wrap: wrap;
+
+		@include bp.between(md, lg) {
+			aspect-ratio: inherit;
+		}
+
+		@include bp.max(xs) {
+			height: auto;
+			width: 100%;
+		}
+
+		picture {
+			height: 100%;
+		}
+
+		img {
+			border-radius: 10px;
+			height: 100%;
+			width: 100%;
+			object-fit: cover;
+		}
+	}
+
+	// ── Block heading ────────────────────────────────────────
+	&__title {
+		margin: 0;
+	}
+
+	// ── Body description paragraph ───────────────────────────
+	&__description {
+		margin: 0;
+	}
+
+	// ── CTA button group ─────────────────────────────────────
+	&__actions {
+		align-items: center;
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--gb_space_7); // 16px → 20px
+
+		@include bp.max(md) {
+			.site-btn {
+				flex: 100%;
+				width: 100%;
+			}
+		}
+	}
+
+	// ─────────────────────────────────────────────────────────
+	// MODIFIER — Full Width: image breaks out of container
+	// ─────────────────────────────────────────────────────────
+	&--full-width {
+		.iot-block__row {
+			align-items: stretch; // Use stretch or inherit
+		}
+
+		.iot-block__col--left {
+			margin-left: calc(-50vw + 50%);
+			width: 50vw;
+			flex: 0 0 auto; // Use standard flex instead of inherit
+
+			@include bp.max(md) {
+				width: 100%;
+				flex: 100% 0 0;
+				margin: 0;
+			}
+
+			@include bp.min(1921px) {
+				margin-left: 0;
+				width: 50vw;
+				flex: 1 0 0;
+			}
+		}
+
+		.iot-block__col--right {
+			flex: 1 0 0;
+			align-self: center;
+
+			@include bp.max(md) {
+				flex: 100% 0 0;
+			}
+
+			@include bp.min(1921px) {
+				flex: 560px 0 0;
+			}
+		}
+
+		.iot-block__image-mask {
+			width: 100%;
+			height: 100%;
+			border-radius: 0;
+
+			img {
+				border-radius: 0;
+			}
+		}
+
+		&.iot-block--rtl {
+			.iot-block__col--left {
+				margin-right: calc(-50vw + 50%);
+				margin-left: 0;
+				width: 50vw;
+				flex: 0 0 auto;
+
+				@include bp.max(md) {
+					width: 100%;
+					flex: 100% 0 0;
+					margin: 0;
+				}
+
+				@include bp.min(1921px) {
+					margin-right: 0;
+					width: 50vw;
+					flex: 1 0 0;
+				}
+			}
+		}
+	}
+
+	// ─────────────────────────────────────────────────────────
+	// MODIFIER — RTL: image on the right
+	// ─────────────────────────────────────────────────────────
+	&--rtl {
+		.iot-block__col--left {
+			order: 2;
+
+			@include bp.max(md) {
+				order: 2; // keep below content on mobile
+			}
+		}
+
+		.iot-block__col--right {
+			order: 1;
+		}
+	}
+
+	// ─────────────────────────────────────────────────────────
+	// MODIFIER — align-center
+	// ─────────────────────────────────────────────────────────
+	&--align-center {
+		.iot-block__row {
+			align-items: center;
+		}
+	}
+
+	// ─────────────────────────────────────────────────────────
+	// MODIFIER — align-start
+	// ─────────────────────────────────────────────────────────
+	&--align-start {
+		.iot-block__row {
+			align-items: flex-start;
+
+			@include bp.max(md) {
+				align-items: unset; // reset on mobile (stacked)
+			}
+		}
+	}
+}

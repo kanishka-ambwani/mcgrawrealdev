@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Home</title>
+	<link rel="stylesheet" href="../assets/build/styles.min.css" />
+</head>
+
+<body>
+	<main id="main-section" class="main-section">
+		<div id="page-section" class="page-section">
+
+			<div class="gl-s128"></div>
+			<!-- Example of text popup -->
+			<section class="container-980" aria-label="Text Popup Example">
+				<div class="wrapper">
+					<div class="custom-popup__content">
+						<a href="#lity-content" class="site-btn" data-lity aria-label="Open Text Popup">Popup
+							Content</a>
+					</div>
+
+					<div class="gl-s96"></div>
+
+					<!-- Theme Video Block (BEM) -->
+					<div class="theme-video theme-video__block">
+						<div class="theme-video__image-wrapper">
+							<!-- WCAG Addition: role="button" aria-label added for clarity -->
+							<a href="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+								class="theme-video__link" role="button" aria-label="Play Big Buck Bunny Video"
+								data-lity>
+								<picture>
+									<img src="https://fastly.picsum.photos/id/10/2500/1667.jpg?hmac=J04WWC_ebchx3WwzbM-Z4_KC_LeLBWr5LZMaAkWkF68"
+										class="theme-video__poster" alt="Scenic landscape poster image" width="780"
+										height="524" loading="lazy" decoding="async">
+								</picture>
+								<div class="theme-video__play-button" aria-hidden="true">
+									<img src="../assets/src/images/play-icon.svg" alt="" width="24" height="24">
+								</div>
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+
+			<!-- popup structures (Loaded via Lity default logic) -->
+			<div id="lity-iframe-video" class="lity-hide theme-video__popup">
+				<div class="custom-popup__block-design">
+					<iframe title="Big Buck Bunny Video" frameborder="0" allowfullscreen="" allow="; fullscreen"
+						src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"></iframe>
+				</div>
+			</div>
+
+			<div id="lity-content" class="lity-hide lity-container--large">
+				<div class="lity-content-design text-l-reg">
+					<p>We’ll introduce you to clinicians we’ve gotten to know personally, so you can skip sifting
+						through general applications.</p>
+					<p>We’ll introduce you to clinicians we’ve gotten to know personally, so you can skip sifting
+						through general applications.</p>
+					<p>We’ll introduce you to clinicians we’ve gotten to know personally, so you can skip sifting
+						through general applications.</p>
+				</div>
+			</div>
+
+			<div class="gl-s128"></div>
+		</div>
+	</main>
+
+
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+	<script type="text/javascript" src="../assets/build/scripts.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/lity/2.4.1/lity.min.js"></script>
+	<script type="text/javascript" src="../assets/src/js/header/topbar.js"></script>
+
+</body>
+
+</html>

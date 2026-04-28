@@ -1,0 +1,44 @@
+/*
+Theme Name: Custom Theme
+Theme URI: http://CustomDesign.com
+Author: Team Custom
+Author URI: http://CustomDesign.com/team
+Description: WordPress theme by Custom Design
+Version: 1.0
+*/
+
+/* Variables */
+@use "partials/variables/variables";
+
+/* Mixins */
+@use "partials/mixins/mixins";
+
+/* Fonts */
+@use "partials/fonts/fonts";
+
+/* Defaults */
+@use "partials/defaults/defaults";
+
+/* Typography */
+@use "partials/typography/typography";
+
+/* Elements */
+@use "partials/elements/elements";
+
+/* Forms */
+@use "partials/forms/forms";
+
+/* Media */
+@use "partials/media/media";
+
+/* Core */
+@use "partials/core/core";
+
+/* Blocks */
+@use "partials/wp-blocks/wp-blocks";
+
+/* Site */
+@use "partials/site/site";
+
+/* Vendors CSS Example */
+@use "vendors/magnific-popup.css";

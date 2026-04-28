@@ -1,0 +1,34 @@
+{
+    "name": "acf/stats",
+    "title": "Stats",
+    "description": "A custom stats block.",
+    "editorScript": "wp-theme-stats",
+    "script": "wp-theme-stats",
+    "style": "wp-theme-stats",
+    "editorStyle": "wp-theme-stats",
+    "category": "theme-blocks",
+    "icon": "analytics",
+    "keywords": [
+        "stats",
+        "image",
+        "text",
+        "content"
+    ],
+    "supports": {
+        "align": true,
+        "anchor": true
+    },
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "block-stats.php"
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview": "stats-preview.webp"
+            }
+        }
+    },
+    "align": "full"
+}

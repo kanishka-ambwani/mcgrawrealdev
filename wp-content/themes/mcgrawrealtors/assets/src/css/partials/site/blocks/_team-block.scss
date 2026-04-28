@@ -1,0 +1,106 @@
+@use "../../variables/breakpoints" as bp;
+
+// ============================================================
+//  Team Block  — BEM + Project Variables
+// ============================================================
+
+.team-block {
+
+	// ── Grid Layout ───────────────────────────────────────────
+	&__grid {
+		display: grid;
+		gap: 45px;
+		grid-template-columns: repeat(5, 1fr);
+
+		@include bp.max(xl) {
+			// 1200px
+			gap: 35px;
+			grid-template-columns: repeat(4, 1fr);
+		}
+
+		@include bp.max(lg) {
+			// 991px
+			grid-template-columns: repeat(3, 1fr);
+		}
+
+		@include bp.max(sm) {
+			// 640px
+			gap: 15px;
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		@media (max-width: 319px) {
+			// XS micro mobile
+			gap: 20px 0;
+			grid-template-columns: 1fr;
+		}
+	}
+
+	&__column {
+		// Wrapper base if needed
+	}
+
+	// ── Member Card (Button/Link) ─────────────────────────────
+	&__member {
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+		text-align: center;
+		text-decoration: none;
+		border: none;
+		background: transparent;
+		padding: 0;
+		cursor: pointer;
+		color: inherit;
+
+		// Focus styles for accessibility
+		&:focus-visible {
+			outline: 2px solid var(--gb_primary_green);
+			outline-offset: 4px;
+			border-radius: 4px;
+		}
+	}
+
+	// ── Member Image ──────────────────────────────────────────
+	&__image-wrapper {
+		display: flex;
+		flex-direction: column;
+		position: relative;
+		width: 100%;
+
+		img {
+			border-radius: 50%;
+			height: clamp(140px, calc(8.75rem + ((1vw - 7.68px) * 10.3093)), 200px);
+			margin: 0 auto;
+			object-fit: cover;
+			width: clamp(140px, calc(8.75rem + ((1vw - 7.68px) * 10.3093)), 200px);
+		}
+	}
+
+	// ── Content Layout ────────────────────────────────────────
+	&__content {
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+		width: 100%;
+	}
+
+	&__name {
+		// Typography mixin placeholder
+	}
+
+	&__position {
+		// Typography mixin placeholder
+	}
+
+	// ── Footer CTA ────────────────────────────────────────────
+	&__footer {
+		display: flex;
+		flex-direction: column;
+		margin-top: auto; // push to bottom
+
+		.text-link {
+			justify-content: center;
+		}
+	}
+}
